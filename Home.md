@@ -1,4 +1,2 @@
-Welcome to the LedStripController wiki!
 
-
-## Connect to Wifi
+## Connect to WiFi
