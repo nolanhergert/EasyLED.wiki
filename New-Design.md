@@ -6,4 +6,4 @@
 ### Audio extension cables
   * Use a rubber gasket around it. Seems to work for other projects, should work fine for me.  
   * 28 awg wires are barely ok, will carry 1A in the air. 
-  * $.20 each in quantity for a male to male. https://www.alibaba.com/product-detail/Alibaba-Wholesale-3-5mm-jack-Audio_1600188319501.html?spm=a2700.7724857.normal_offer.d_title.6ddf631fibsslr, 
+  * $.20 each in quantity for a male to male, but strangely only on Alibaba and not on AliExpress, Monoprice, etc. https://www.alibaba.com/product-detail/Alibaba-Wholesale-3-5mm-jack-Audio_1600188319501.html?spm=a2700.7724857.normal_offer.d_title.6ddf631fibsslr, 
