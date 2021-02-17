@@ -28,8 +28,10 @@ ESP-12F has some "don't connect" pins on bottom of board. ESP-12S removes them f
 
 ### Open Questions
 Several of them. Need to answer before order.
-  * How to program?
+  * How to program the module in manufacturing? (easy question, just need details). Only need OTA programming for most customers in reality, I think.
   * Do I want the battery included or separate? Really want it separate...
+    * Nice thing about separate is .... and it's gone.
+  * Removable case that is waterproof and screws shut. I still like the idea. Cheaper and hackable hopefully.
 
 ### Todos
   * What voltage regulator chip to do?
