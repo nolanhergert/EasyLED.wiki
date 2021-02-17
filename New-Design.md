@@ -8,3 +8,24 @@ Another concept. Doesn't have to be this, but it is ubiquitous.
   * Use a rubber gasket around it. Seems to work for other projects, should work fine for me. Maybe throw in some marine heat shrink for mechanical and waterproof stability
   * 28 awg wires are barely ok, will carry 1A in the air. **But what about in epoxy? TEST**
   * $.20 each in quantity for a male to male, but strangely only on Alibaba and not on AliExpress, Monoprice, etc. https://www.alibaba.com/product-detail/Alibaba-Wholesale-3-5mm-jack-Audio_1600188319501.html?spm=a2700.7724857.normal_offer.d_title.6ddf631fibsslr, 
+
+
+## PCB
+Probably am going to do a custom PCB? Why?
+  * Most people have no need for serial
+  * Level shifters instead of 1A diode (fuse). However, battery or USB micro cable probably won't power more than that?
+    * Use the same ones as that other guy...
+  * More room for audio jack connectors. Also they can be soldered on directly, don't need to do wire soldering.
+  * Don't have to do any through hole soldering / trimming!
+  * JLCPCB assembly costs are quite cheap. $10 starting, then $.00015 a joint. So one penny for 100 joints?!
+
+Wemos D1 Mini has an ADC converter for 1.1V to 3.3V. Probably want that
+
+ESP-12F has some "don't connect" pins on bottom of board. ESP-12S removes them for a few cents more. $1.58 per module using LCSC vs $1.09 with AliExpress. For cheap automated assembly, that's a pretty small overhead.
+### Pros
+  * Pretty straightforward to use bare ESP8266 chip. 
+
+### Questions
+Several of them. Need to answer before order.
+  * How to program?
+  * Do I want the battery included or separate? Really want it separate...
