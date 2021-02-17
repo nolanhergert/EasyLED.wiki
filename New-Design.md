@@ -18,6 +18,7 @@ Probably am going to do a custom PCB? Why?
   * More room for audio jack connectors. Also they can be soldered on directly, don't need to do wire soldering.
   * Don't have to do any through hole soldering / trimming!
   * JLCPCB assembly costs are quite cheap. $10 starting, then $.00015 a joint. So one penny for 100 joints?!
+  * One sided board with very little assembly.
 
 Wemos D1 Mini has an ADC converter for 1.1V to 3.3V. Probably want that
 
@@ -25,7 +26,11 @@ ESP-12F has some "don't connect" pins on bottom of board. ESP-12S removes them f
 ### Pros
   * Pretty straightforward to use bare ESP8266 chip. 
 
-### Questions
+### Open Questions
 Several of them. Need to answer before order.
   * How to program?
   * Do I want the battery included or separate? Really want it separate...
+
+### Todos
+  * What voltage regulator chip to do?
+  * For large orders, panelize it to stay under 50 unit limit.
