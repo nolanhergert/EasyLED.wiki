@@ -36,3 +36,7 @@ Several of them. Need to answer before order.
 ### Todos
   * What voltage regulator chip to do?
   * For large orders, panelize it to stay under 50 unit limit.
+
+### Power 
+  * Can just connect directly to USB power and ground pins and get 1A at ~4.5V on your power banks. Pretty good I'd say!
+  * Another official option is a "charger detector" https://electronics.stackexchange.com/questions/136256/how-can-i-use-a-greater-usb-charge-current-without-device-enumeration?noredirect=1&lq=1. $.40. 
