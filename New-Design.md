@@ -35,8 +35,9 @@ Several of them. Need to answer before order.
   * Removable case that is waterproof and screws shut. I still like the idea. Cheaper and hackable hopefully.
 
 ### Todos
-  * What voltage regulator chip to do?
+  * What voltage regulator chip to do? Level shifter, ADC adjuster? (probably don't need that)
   * For large orders, panelize it to stay under 50 unit limit.
+  * Do audio connectors short while powered on **and cause problems?**
 
 ### Power 
   * Can just connect directly to USB power and ground pins and get 1A at ~4.5V on your power banks. Pretty good I'd say!
