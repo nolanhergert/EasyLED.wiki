@@ -32,7 +32,9 @@ Several of them. Need to answer before order.
   * How to program the module in manufacturing? (easy question, just need details). Only need OTA programming for most customers in reality, I think.
   * Do I want the battery included or separate? Really want it separate...
     * Nice thing about separate is .... and it's gone.
-  * Removable case that is waterproof and screws shut. I still like the idea. Cheaper and hackable hopefully.
+  * Removable case that is waterproof and clips or worst case glues shut.
+    * Allows for after-the-fact modifications/additions via drilling, when you provide PTH spots
+  * If doing potting, then how to keep it from going into usb micro holes on top? Need to put a usb cable in there or something...
 
 ### Todos
   * What voltage regulator chip to do? Level shifter, ADC adjuster? (probably don't need that)
