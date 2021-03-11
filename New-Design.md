@@ -1,3 +1,9 @@
+## Requirements
+  * End-customer has to be able to pick and choose LED strips / devices and connect them themselves with minimal fuss. Don't want to customize at the factory.
+
+### Observations
+  * Hard to waterproof dupont wire connectors, whereas an audio jack w/ gasket seems a robust solution. Kind of spendy though.
+
 ## Waterproof non-ugly connectors
   * I personally don't mind using .1" header connectors (dupont wire) and marine (hot glue lined) heat shrink, but they apparently don't look that professional.
   * Doing it without a connector is just way too hand-done. People will want to mix and match and I don't want to hand-do everything.
