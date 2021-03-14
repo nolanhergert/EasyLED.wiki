@@ -50,7 +50,8 @@ Several of them. Need to answer before order.
   * Removable case that is waterproof and clips or worst case glues shut.
     * Allows for after-the-fact modifications/additions via drilling, when you provide PTH spots
   * If doing potting, then how to keep it from going into usb micro holes on top? Need to put a usb cable in there or something...
-
+  * DIY reflow?
+    * Need to ensure that plate gets hot enough to reflow lead free solder.
 ### Todos
   * What voltage regulator chip to do? Level shifter, ADC adjuster? (probably don't need that)
   * Level Shifter: Don't need bi-directional level shifting and no current carrying, making it much simpler.
