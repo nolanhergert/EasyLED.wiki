@@ -18,6 +18,7 @@ Another concept. Doesn't have to be this, but it is ubiquitous.
     * 3.5mm $.12 in quantity: https://www.alibaba.com/product-detail/Jack-3-5mm-Audio-Extension-Cable_62248272505.html?spm=a2700.galleryofferlist.normal_offer.d_title.61375d67mrZvUN
     * $25 shipping
     * 2.5mm, $.40 per end: https://www.alibaba.com/product-detail/Mini-Jack-2-5mm-3-5mm_62322389294.html?spm=a2700.galleryofferlist.normal_offer.d_title.52fb33d5C4akla
+    * 2.5mm ships from USA, sorta slim, $.60 in quantity. https://www.mycablemart.com/store/cart.php?m=product_detail&p=5757
   * Use a TRRS connector, assuming it's the same price, just in case. Never know when it will come in handy in the future..
 
 
