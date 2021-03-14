@@ -15,6 +15,7 @@ Another concept. Doesn't have to be this, but it is ubiquitous.
   * Use a rubber gasket around it. Seems to work for other projects, should work fine for me. Maybe throw in some marine heat shrink for mechanical and waterproof stability
   * 28 awg wires are barely ok, will carry 1A in the air. **But what about in epoxy? TEST**
   * $.20 each in quantity for a male to male, but strangely only on Alibaba and not on AliExpress, Monoprice, etc. https://www.alibaba.com/product-detail/Alibaba-Wholesale-3-5mm-jack-Audio_1600188319501.html?spm=a2700.7724857.normal_offer.d_title.6ddf631fibsslr,
+    * 2.5mm, $.40 per end: https://www.alibaba.com/product-detail/Mini-Jack-2-5mm-3-5mm_62322389294.html?spm=a2700.galleryofferlist.normal_offer.d_title.52fb33d5C4akla
   * Use a TRRS connector, assuming it's the same price, just in case. Never know when it will come in handy in the future..
 
 
