@@ -55,6 +55,7 @@ Several of them. Need to answer before order.
     * Just need buffers / mosfet?
     * Dude on Arduino says:
 > Well, I don't know that "everyone" agrees in respect of the 74HCT245.  If it is the most readily (and cheaply) available, so be it but the 74HCT14 is simpler and has exactly the same effect.  And the  will most likely do just as well and is the most readily available of all.
+      * But don't like this schmitt trigger solution since it inverts the output, and apparently you can't flip them in software?!
   * For large orders, panelize it to stay under 50 unit limit.
   * Do audio connectors short while powered on **and cause problems?**
 
