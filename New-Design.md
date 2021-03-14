@@ -50,6 +50,11 @@ Several of them. Need to answer before order.
 
 ### Todos
   * What voltage regulator chip to do? Level shifter, ADC adjuster? (probably don't need that)
+  * Level Shifter: Don't need bi-directional level shifting and no current carrying, making it much simpler.
+    * DON'T NEED LEVEL SHIFTERS FOR SMALL NUMBERS OF WS2812?! Cool, try it out with good 5V with no diode drop.
+    * Just need buffers / mosfet?
+    * Dude on Arduino says:
+> Well, I don't know that "everyone" agrees in respect of the 74HCT245.  If it is the most readily (and cheaply) available, so be it but the 74HCT14 is simpler and has exactly the same effect.  And the  will most likely do just as well and is the most readily available of all.
   * For large orders, panelize it to stay under 50 unit limit.
   * Do audio connectors short while powered on **and cause problems?**
 
