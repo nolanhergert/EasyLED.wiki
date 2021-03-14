@@ -2,7 +2,8 @@
   * End-customer has to be able to pick and choose LED strips / devices and connect them themselves with minimal fuss. Don't want to customize at the factory.
 
 ### Observations
-  * Hard to waterproof dupont wire connectors, whereas an audio jack w/ gasket seems a robust solution. Kind of spendy though.
+  * "Not pretty" to waterproof dupont wire connectors, whereas an audio jack w/ gasket seems a robust solution. Kind of spendy though.
+  * 
 
 ## Waterproof non-ugly connectors
   * I personally don't mind using .1" header connectors (dupont wire) and marine (hot glue lined) heat shrink, but they apparently don't look that professional.
@@ -32,7 +33,12 @@ Wemos D1 Mini has an ADC converter for 1.1V to 3.3V. Probably want that
 ESP-12F has some "don't connect" pins on bottom of board. ESP-12S removes them for a few cents more. $1.58 per module using LCSC vs $1.09 with AliExpress. For cheap automated assembly, that's a pretty small overhead.
 ### Pros
   * Pretty straightforward to use bare ESP8266 chip. 
-
+### Costs
+| Part  | LCSC | AliExpress  |
+|---|---|---|
+| ESP8266 Module  | $1.50  | $1.00?  |
+| 2.5mm Audio Jack  | $.20  |   |
+|   |   |   |
 ### Open Questions
 Several of them. Need to answer before order.
   * How to program the module in manufacturing? (easy question, just need details). Only need OTA programming for most customers in reality, I think.
