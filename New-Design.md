@@ -29,6 +29,8 @@ Probably am going to do a custom PCB? Why?
   * More room for audio jack connectors. Also they can be soldered on directly, don't need to do wire soldering.
   * Don't have to do any through hole soldering / trimming!
   * JLCPCB assembly costs are quite cheap. $10 starting, then $.00015 a joint. So one penny for 100 joints?!
+    * Available parts: https://jlcpcb.com/parts
+      * Has mostly only **flat** SMT components. Micro usb included
   * One sided board with very little assembly.
 
 Wemos D1 Mini has an ADC converter for 1.1V to 3.3V. Probably want that
