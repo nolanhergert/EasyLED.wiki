@@ -21,7 +21,7 @@ Another concept. Doesn't have to be this, but it is ubiquitous.
     * 2.5mm, $.40 per end: https://www.alibaba.com/product-detail/Mini-Jack-2-5mm-3-5mm_62322389294.html?spm=a2700.galleryofferlist.normal_offer.d_title.52fb33d5C4akla
     * 2.5mm ships from USA, sorta slim, $.60 in quantity. https://www.mycablemart.com/store/cart.php?m=product_detail&p=5757
   * Use a TRRS connector, assuming it's the same price, just in case. Never know when it will come in handy in the future..
-    * Two wires are required for I2C. However, it's likely that if you have another wemos, then you'll just connect over wifi :)
+    * Two wires are required for I2C. However, it's likely that if you have another wemos, then you'll just connect over wifi :). However, that might suck power over time unless you manage it? Just need to sync settings initially and check clock drift.
 
 
 ## PCB
