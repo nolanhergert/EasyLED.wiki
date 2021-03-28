@@ -5,11 +5,21 @@
   * "Not pretty" to waterproof dupont wire connectors, whereas an audio jack w/ gasket seems a robust solution. Kind of spendy though.
   * 
 
-## Waterproof non-ugly connectors
+## Water resistant non-ugly connectors
   * I personally don't mind using .1" header connectors (dupont wire) and marine (hot glue lined) heat shrink, but they apparently don't look that professional.
   * Doing it without a connector is just way too hand-done. People will want to mix and match and I don't want to hand-do everything.
   * Hot glue works too, but most people don't want to deal with it. However, DIY folks will.
- 
+
+### USB Jack
+Doesn't matter usb c or micro usb, at least I don't think...
+  * JLCPCB support pick and placing the female side of this jack
+  * Bummer is that I can't use both sides of the cable in general...
+  
+
+$.25 for micro usb cable: https://www.alibaba.com/product-detail/cantell-3A-High-grade-android-usb_62421542827.html?spm=a2700.7724857.normal_offer.d_title.21fe39d3j1B0JJ
+
+AliExpress, they don't have them for cheaper than $.60.
+
 ### Audio extension cables (ideally smaller, so 2.5mm)
 Another concept. Doesn't have to be this, but it is ubiquitous. 
   * Use a rubber gasket around it. Seems to work for other projects, should work fine for me. Maybe throw in some marine heat shrink for mechanical and waterproof stability
