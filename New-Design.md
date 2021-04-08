@@ -1,3 +1,8 @@
+### Garrett
+  * Most people don't want to solder, correct?
+  * Any additional thoughts / feedback from his prototype?
+
+
 ## Goals
   * Provide an off the shelf way for non-technical users to configure a shock and water resistant device for several different uses with minimal fuss.
   * Allow for cheap automated assembly if possible. Probably want to avoid through hole.
