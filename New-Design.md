@@ -1,6 +1,19 @@
-## Requirements
-  * End-customer has to be able to pick and choose LED strips / devices and connect them themselves with minimal fuss. Don't want to customize at the factory.
+## Goals
+  * Provide an off the shelf way for non-technical users to configure a shock and water resistant device for several different uses with minimal fuss.
+  * Allow for cheap automated assembly if possible. Probably want to avoid through hole.
 
+
+
+## Requirements
+  * End-customer has to be able to pick and choose LED strips / devices and connect them themselves (no soldering) with minimal fuss. Don't want to customize at the factory.
+  * Water resistance needs to be injection molded, probably a case. Injection molding potting can work, but only a case is needed for rain and splash resistance.
+    * Although 3D printing should work too, at least for prototyping
+    * Would be nice to have punchouts for additional side connectors? Not sure.
+  * Drop resistant from 6 feet with the weight of the helmet on it.
+  * Allow for >2 voltages/power supplies, probably with a cuttable trace in the middle of the board? Left side is one power supply, right side is another?
+
+### Feedback
+  * Ask in EEVBlog forum or Hackaday?
 ### Observations
   * "Not pretty" to waterproof dupont wire connectors, whereas an audio jack w/ gasket seems a robust solution. Kind of spendy though.
   * 
