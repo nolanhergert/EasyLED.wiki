@@ -1,6 +1,7 @@
 ## Goals
   * Provide an off the shelf way for non-technical users to configure a shock and water resistant device for several different uses with minimal fuss.
   * Allow for cheap automated assembly if possible. Probably want to avoid through hole.
+  * External power supply so anything can be used. USB Power supply, phone power bank, 12V from batteries, etc. Also allows you to replace the power supply easily!
 
 
 
@@ -15,7 +16,7 @@
 ### Feedback
   * Ask in EEVBlog forum or Hackaday?
 ### Observations
-  * "Not pretty" to waterproof dupont wire connectors, whereas an audio jack w/ gasket seems a robust solution. Kind of spendy though.
+  * Dupont wires (multicolored) are good for prototyping, but kind of look like a prototype instead of USB cable black with double insulation.
   * 
 
 ## Water resistant non-ugly connectors
@@ -26,10 +27,12 @@
 ### USB Jack
 Doesn't matter usb c or micro usb, at least I don't think...
   * JLCPCB support pick and placing the female side of this jack
-  * Bummer is that I can't use both sides of the cable in general...
+  * USB Micro jack is reliably $.03, whereas USB C is reliably $.10. Not *that* much of a difference.
   
 
 $.25 for micro usb cable: https://www.alibaba.com/product-detail/cantell-3A-High-grade-android-usb_62421542827.html?spm=a2700.7724857.normal_offer.d_title.21fe39d3j1B0JJ
+$.30 for one sided USB C cable: https://www.alibaba.com/product-detail/Usb-Type-C-Cable-Type-C_62038680599.html?spm=a2700.galleryofferlist.normal_offer.d_title.2b07477cf2Lopt&s=p
+  * Potential long term is for USB C cables to be double ended. Woo!
 
 AliExpress, they don't have them for cheaper than $.60.
 
