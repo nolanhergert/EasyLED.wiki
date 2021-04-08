@@ -3,6 +3,8 @@
   * Allow for cheap automated assembly if possible. Probably want to avoid through hole.
   * External power supply so anything can be used. USB Power supply, phone power bank, 12V from batteries, etc. Also allows you to replace the battery when it dies easily!
 
+### Reach / Nice to Have
+  * Compatible with WLED, especially multi-pin (ESP32 is best here I think)
 
 
 ## Requirements
