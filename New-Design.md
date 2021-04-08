@@ -4,14 +4,15 @@
   * External power supply so anything can be used. USB Power supply, phone power bank, 12V from batteries, etc. Also allows you to replace the battery when it dies easily!
 
 ### Reach / Nice to Have
-  * Compatible with WLED, especially multi-pin (ESP32 is best here I think)
+  * Compatible with WLED, especially multi-pin (ESP32 is best here I think, and only $.50 more than ESP8266)
 
 
 ## Requirements
   * End-customer has to be able to pick and choose LED strips / devices and connect them themselves (no soldering) with minimal fuss. Don't want to customize at the factory.
   * Water resistance needs to be injection molded, probably a case. Injection molding potting can work, but only a case is needed for rain and splash resistance.
     * Although 3D printing should work too, at least for prototyping
-    * Would be nice to have punchouts for additional side connectors? Not sure.
+    * Punchouts for unused connectors? KISS. Easier to cut a hole and push a compliant seal into it. Need seal to be flush but somewhat easily removable...Ahh, hollow so it can deform and be grabbed with needle nose?
+    * Punchouts for individually populated connectors?
   * Drop resistant from 6 feet with the weight of the helmet on it.
   * Allow for >2 voltages/power supplies, probably with a cuttable trace in the middle of the board? Left side is one power supply, right side is another?
 
