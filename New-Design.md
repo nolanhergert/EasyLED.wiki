@@ -6,7 +6,10 @@
 ## Goals
   * Provide an off the shelf way for non-technical users to configure a shock and water resistant device for several different uses with minimal fuss.
   * Allow for cheap automated assembly if possible. Probably want to avoid through hole.
-  * External power supply so anything can be used. USB Power supply, phone power bank, 12V from batteries, etc. Also allows you to replace the battery when it dies easily!
+  * Modular:
+    * Power supply so anything can be used. USB Power supply, phone power bank, 12V from batteries, etc.
+      * Also allows you to replace the battery when it inevitably dies!
+    * LED strips, they'll get broken / wear out. Replace it easily.
   * Open source / cloneable / modifiable. Allow people to make their own modules and mass manufacture it. That's how you get your baby out there and outlasting you!
 
 ### Reach / Nice to Have
