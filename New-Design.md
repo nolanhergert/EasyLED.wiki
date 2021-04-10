@@ -1,6 +1,26 @@
 ### Garrett
-  * Most people don't want to solder, correct?
-  * Any additional thoughts / feedback from his prototype?
+Cables with less tension. More pliable wire.
+
+Not very bright in the daytime. Needs to be bright enough in the daytime to replace a red blinky, which *is* visible in the daytime from behind, at least.
+
+Changing each pin as a block felt clunky. He'd prefer it to be all open at once. But maybe some don't want everything at once. Accordion view!
+
+Weight wasn't an issue. 2X18650.
+
+If there was a way to *not* strap it through, that'd be preferable for MIPS and motorcycle helmets, etc.
+
+What happens if you plug either the led strip or the controller into usb micro powre supply? USB C? Computer?
+
+Allow people to use their own patterns, but probably more important is customization like WLED.
+
+Drop resistance with more than just helmet weight.
+
+Modular design. If an LED strip goes out, allow easy procurement and replacement.
+
+Obsolesence statement on a device. They will support it until XX date.
+  * Adafruit has it.
+  https://hackaday.com/2018/09/24/planned-obsolescence-isnt-a-thing-but-its-your-fault/
+  * 
 
 
 ## Goals
