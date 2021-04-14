@@ -60,6 +60,9 @@ Obsolesence statement on a device. They will support it until XX date.
 Doesn't matter usb c or micro usb, at least I don't think...
   * JLCPCB support pick and placing the female side of this jack
   * USB Micro jack is reliably $.03, whereas USB C is reliably $.10. Not *that* much of a difference.
+  * People already have plenty of USB Micro cables. Most battery designs have a usb micro cable already (at least the Monoprice ones)
+  * Dollar Tree has both for $1. They interestingly don't say the USB C carries 2.1A though. Need to test it!
+  * **Not** using it for actual USB
   
 
 $.25 for micro usb cable: https://www.alibaba.com/product-detail/cantell-3A-High-grade-android-usb_62421542827.html?spm=a2700.7724857.normal_offer.d_title.21fe39d3j1B0JJ
