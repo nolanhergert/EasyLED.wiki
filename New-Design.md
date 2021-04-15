@@ -34,6 +34,7 @@ Obsolesence statement on a device. They will support it until XX date.
 
 ### Reach / Nice to Have
   * Compatible with WLED, especially multi-pin (ESP32 is best here I think, and only $.50 more than ESP8266)
+  * ESD protection? https://electronics.stackexchange.com/questions/463862/are-mosfet-drains-esd-sensitive
 
 
 ## Requirements
