@@ -51,41 +51,8 @@ Obsolesence statement on a device. They will support it until XX date.
 ### Observations
   * Dupont wires (multicolored) are good for prototyping, but kind of look like a prototype instead of USB cable black with double insulation.
   * 
-
-## Water resistant non-ugly connectors
-  * I personally don't mind using .1" header connectors (dupont wire) and marine (hot glue lined) heat shrink, but they apparently don't look that professional.
-  * Doing it without a connector is just way too hand-done. People will want to mix and match and I don't want to hand-do everything.
-  * Hot glue works too, but most people don't want to deal with it. However, DIY folks will.
-
-### USB Jack
-Doesn't matter usb c or micro usb, at least I don't think...
-  * JLCPCB support pick and placing the female side of this jack
-  * USB Micro jack is reliably $.03, whereas USB C is reliably $.10. Not *that* much of a difference.
-  * Easy to find USB micro cables of the proper length for $.30-$.40 in quantities of 100 stateside on ebay. Cheap USB C cables still have $100 shipping on Alibaba.
-  * People already have plenty of USB Micro cables. Most battery designs have a usb micro cable already (at least the Monoprice ones)
-  * Dollar Tree has both for $1. They interestingly don't say the USB C carries 2.1A though. Need to test it!
-  * **Not** using it for actual USB
-  
-
-$.25 for micro usb cable: https://www.alibaba.com/product-detail/cantell-3A-High-grade-android-usb_62421542827.html?spm=a2700.7724857.normal_offer.d_title.21fe39d3j1B0JJ
-$.30 for one sided USB C cable: https://www.alibaba.com/product-detail/Usb-Type-C-Cable-Type-C_62038680599.html?spm=a2700.galleryofferlist.normal_offer.d_title.2b07477cf2Lopt&s=p
-  * Potential long term is for USB C cables to be double ended. Woo!
-
-AliExpress, they don't have them for cheaper than $.60.
-
-### Audio extension cables (ideally smaller, so 2.5mm)
-Another concept. Doesn't have to be this, but it is ubiquitous. 
-  * Use a rubber gasket around it. Seems to work for other projects, should work fine for me. Maybe throw in some marine heat shrink for mechanical and waterproof stability
-  * 28 awg wires are barely ok, will carry 1A in the air. **But what about in epoxy? TEST**
-  * $.20 each in quantity for a male to male, but strangely only on Alibaba and not on AliExpress, Monoprice, etc. https://www.alibaba.com/product-detail/Alibaba-Wholesale-3-5mm-jack-Audio_1600188319501.html?spm=a2700.7724857.normal_offer.d_title.6ddf631fibsslr,
-    * 3.5mm $.12 in quantity: https://www.alibaba.com/product-detail/Jack-3-5mm-Audio-Extension-Cable_62248272505.html?spm=a2700.galleryofferlist.normal_offer.d_title.61375d67mrZvUN
-      * Ask them if they will do a run of 2.5mm? (smaller outer width too)
-    * $25 shipping
-    * 2.5mm, $.40 per end: https://www.alibaba.com/product-detail/Mini-Jack-2-5mm-3-5mm_62322389294.html?spm=a2700.galleryofferlist.normal_offer.d_title.52fb33d5C4akla
-    * 2.5mm ships from USA, sorta slim, $.60 in quantity. https://www.mycablemart.com/store/cart.php?m=product_detail&p=5757
-  * Use a TRRS connector, assuming it's the same price, just in case. Never know when it will come in handy in the future..
-    * Two wires are required for I2C. However, it's likely that if you have another wemos, then you'll just connect over wifi :). However, that might suck power over time unless you manage it? Just need to sync settings initially and check clock drift.
-
+## Connectors
+See [Connector](../Connector)
 
 ## PCB
 Probably am going to do a custom PCB? Why?
