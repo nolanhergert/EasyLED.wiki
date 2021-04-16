@@ -5,6 +5,6 @@ Note: Ranked by importance
 | Category  | Dupont/Ribbon | Audio Jack  | USB Micro | USB C  |
 |---|---|---|---|---|
 | **Cost** |   |   |   |   |
+| **Manufacturability** | No, TH. Requires manual assembly  | No, for some reason  | Yes  |   |
+| **Power** (4V, 1A min) |   |   |   |   |
 | **Looks** | Hard to get ribbon cable all black.<br /> Multi-color dupont apparently looks like a prototype and not scuff resistant |   |   |   |
-| **Pick and Place** | No, TH. Requires manual assembly  | No, for some reason  | Yes  |   |
-| **Power**  |   |   |   |   |
