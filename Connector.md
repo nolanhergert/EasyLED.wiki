@@ -1,5 +1,9 @@
 Kind of require USB for using external USB power, but what about the LED strips and other stuff?
 
+Requirements:
+  * At least 3 pins. 4 is preferable. Power, ground, data 1, data 2.
+  * I think injection over-molded. However, might not be necessary? Need to test.
+
 Note: All connector types are good enough for water resistance (I think, untested) and strain relief. 
 Note: Ranked by importance
 | Category  | Dupont/Ribbon/.1" header | Audio Jack  | USB Micro | USB C  |
