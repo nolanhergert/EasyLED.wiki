@@ -1,5 +1,6 @@
 ## Permeability
   * Is immersion in liquid water the same effect as a cloud of water vapor? I would think so, since vapor can escape from the water into the object, right?
+  * Can dissolved salt go through silicone?
 
 
 
