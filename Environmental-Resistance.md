@@ -1,6 +1,16 @@
 ## Water Testing (No thermal cycling)
   * Bare 2-LED strip lasted several days, but curiously wore out on the 5V wire **and didn't break on the PCB anywhere** (despite wear). Maybe the solder joints last longer than bare copper?
   * With one q-tip of vinegar dipped into a small container of water (about .1% overall acetic acid concentration), the wire for the bare LED strip wore out within hours.
+### Tap Water Tests
+| Material  | Tap Water |
+|---|---|
+| Bare  | Lasts 3 days, infrequent bubbles |
+| UV cure "resin" (cyanoacrylate style)  | Etches quickly, visible frequent bubbles |
+| Super Dry clear nail polish (dot 1) | Frequent bubbles |
+| Fastdry wet n wild clear nail polish (dots 1 and 2)| Infrequent bubbles |
+| Acetic acid curing silicone enveloping bare pcb | Very infrequent bubbles |
+| Silicone sleeve with acetoxy silicone as gasket | No bubbles |
+| IP65 LED strip with hot glue gasket | No bubbles |
 
 Silicone offgassed within 1 day uncovered by a silicone sleeve, two days with a sleeve.
 
