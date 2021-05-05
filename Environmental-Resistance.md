@@ -1,3 +1,10 @@
+## Water Testing (No thermal cycling)
+  * Bare 2-LED strip lasted several days, but curiously wore out on the 5V wire **and didn't break on the PCB anywhere** (despite wear). Maybe the solder joints last longer than bare copper?
+  * With one q-tip of vinegar dipped into a small container of water (about .1% overall acetic acid concentration), the wire for the bare LED strip wore out within hours.
+
+Silicone offgassed within 1 day uncovered by a silicone sleeve, two days with a sleeve.
+
+
 ## Permeability
   * Is immersion in liquid water the same effect as a cloud of water vapor? I would think so, since vapor can escape from the water into the object, right?
   * Can dissolved salt go through silicone?
@@ -9,6 +16,7 @@
   * Some bonding materials are not flexible, so the expansion and contraction can lead to delamination from the surface.
 
 
+
 Do I have to test all the variables at once? How many cycles?
 
 If only 10s of cycles are needed, maybe I can just manually move them back and forth between a hot, humid chamber and the fridge/freezer. Sounds good to me!
@@ -16,6 +24,7 @@ If only 10s of cycles are needed, maybe I can just manually move them back and f
 
 
 
+## Youtube Comment
 
 All great points. Nice hack that you're using a combination of both.
 
