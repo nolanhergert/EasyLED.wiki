@@ -12,6 +12,10 @@
 | Silicone sleeve with acetoxy silicone as gasket | No bubbles, no issues |
 | IP65 LED strip with hot glue gasket | No bubbles, cloudiness due to trapped water vapor. But resolved when dried |
 
+Flickering: https://www.youtube.com/watch?v=RjfsMdw_7rw
+
+
+
 
 Silicone offgassed within 1 day uncovered by a silicone sleeve, two days with a sleeve.
 
