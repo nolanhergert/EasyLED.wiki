@@ -14,7 +14,7 @@
 
 Flickering: https://www.youtube.com/watch?v=RjfsMdw_7rw
 
-
+![](uploads/led_strip_comparison.jpg)
 
 
 Silicone offgassed within 1 day uncovered by a silicone sleeve, two days with a sleeve.
