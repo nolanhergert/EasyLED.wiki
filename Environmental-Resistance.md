@@ -7,10 +7,11 @@
 | Bare  | Lasts 3 days, infrequent bubbles |
 | UV cure "resin" (cyanoacrylate style)  | Etches quickly, visible frequent bubbles |
 | Super Dry clear nail polish (dot 1) | Frequent bubbles |
-| Fastdry wet n wild clear nail polish (dots 1 and 2)| Infrequent bubbles |
-| Acetic acid curing silicone enveloping bare pcb | Very infrequent bubbles |
-| Silicone sleeve with acetoxy silicone as gasket | No bubbles |
-| IP65 LED strip with hot glue gasket | No bubbles |
+| Fastdry wet n wild clear nail polish (dots 1 and 2)| Infrequent bubbles, but flickering by end of day |
+| Acetic acid curing silicone enveloping bare pcb | Very infrequent bubbles, but only on very tip, which was uncovered. No issues |
+| Silicone sleeve with acetoxy silicone as gasket | No bubbles, no issues |
+| IP65 LED strip with hot glue gasket | No bubbles, cloudiness due to trapped water vapor. But resolved when dried |
+
 
 Silicone offgassed within 1 day uncovered by a silicone sleeve, two days with a sleeve.
 
