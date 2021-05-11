@@ -13,7 +13,7 @@
  * Market size... I was surprised when an acquaintance of mine did a computer vision PCB (https://openmv.io/) and has sold **thousands** of them. A .. PCB (when phones or laptop suffice)?! For Computer Vision only?! Thousands?! We both went to Carnegie Mellon and there were only a few people in ECE that were maybe interested in this! 
    * A thought experiment....Think of your <public> high school. How many people would you need to randomly sample to find someone that matched your target market? Let's say 1 in 1000 for my helmet project. How many people would there be in the USA that would match? Guesses?
      * 300,000 people :)  (out of 300 million)
-     * Even an extreme niche is able to meet the wants/desires of thousands of people just in one country.
+     * Even an extreme niche is able to meet the wants/desires of thousands of people just in one country. More thoughts in "The Long Tail" by Chris Anderson. https://www.amazon.com/Long-Tail-Future-Business-Selling/dp/1401309666/
 
 
 
