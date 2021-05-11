@@ -6,7 +6,7 @@ Why should I continue to do this?
 
 
 ### What is the underserved market?
- * People who don't know how to solder / silicone / do wiring and don't want to screw it up.
+ * People who don't know how to solder / silicone / do wiring and don't want to screw it up. In fact, that's really most people (including technical types!)
 
 
 
