@@ -1,8 +1,12 @@
+## Title
+  * Awaken the Inventor Inside?
+
 ## An Elevator Pitch To Hobby "Makers"
   * Why should I continue to do this?
   * I want to focus on lasting, useful products. Then again, are products really designed for planned obsolescence?
   * If someone else makes the product I'm looking for, great! I'll move onto something else and I will have learned a lot in the process :-)
 
+  * Helps you appreciate how much work it takes to make a product you use. As well as allows you to repair it potentially!
 ![](https://imgs.xkcd.com/comics/work.png)
 
 “The brick walls are there for a reason. The brick walls are not there to keep us out. The brick walls are there to give us a chance to show how badly we want something. Because the brick walls are there to stop the people who don’t want it badly enough. They’re there to stop the other people.”
