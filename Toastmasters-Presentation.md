@@ -1,4 +1,4 @@
-## An Elevator Pitch To Myself
+## An Elevator Pitch To Hobby "Makers"
   * Why should I continue to do this?
   * I want to focus on lasting, useful products. Then again, are products really designed for planned obsolescence?
   * If someone else makes the product I'm looking for, great! I'll move onto something else and I will have learned a lot in the process :-)
@@ -7,9 +7,13 @@
 
 “The brick walls are there for a reason. The brick walls are not there to keep us out. The brick walls are there to give us a chance to show how badly we want something. Because the brick walls are there to stop the people who don’t want it badly enough. They’re there to stop the other people.”
 
-### Who is the underserved market?
+### Who is the market?
  * People who don't know how to solder / silicone / do wiring and don't want to screw it up. In fact, that's actually most people (including technical people!)
  * Most bicycle equipment today is not built for off-angle visibility
+ * Market size... I was surprised when an acquaintance of mine did a computer vision PCB (https://openmv.io/) and has sold **thousands** of them. A .. PCB (when phones or laptop suffice)?! For Computer Vision only?! Thousands?! We both went to Carnegie Mellon and there were only a few people in ECE that were maybe interested in this! 
+   * A thought experiment....Think of your <public> high school. How many people would you need to randomly sample to find someone that matched your target market? Let's say 1 in 1000 for my helmet project. How many people would there be in the USA that would match? Guesses?
+     * 300,000 people :)  (out of 300 million)
+     * Even an extreme niche is able to meet the wants/desires of thousands of people just in one country.
 
 
 
