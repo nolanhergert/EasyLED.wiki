@@ -1,5 +1,14 @@
 ## Title
-  * Awaken the Inventor Inside?
+  * Awaken the Inventor Within
+
+## My Needs from the presentation
+  * Does this fulfill an **actual** need or want? Will people actually pay money for this? Or will it just get thrown away?
+  * I don't want the stress of (being late / disappointing) 10000 people asking for something
+    * Simple, let someone else do the startup / kickstarter!
+    * Release as open source
+    * Make 10s of them.
+  * Won't I end up with 10000 grill scrapers in my garage? *Not if you build a prototype each time and iterate*
+### Other people's worries?
 
 ## An Elevator Pitch To Hobby "Makers"
   * Why should I continue to do this?
