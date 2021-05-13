@@ -14,6 +14,9 @@
   * Why should I continue to do this?
   * I want to focus on lasting, useful products. Then again, are products really designed for planned obsolescence?
   * If someone else makes the product I'm looking for, great! I'll move onto something else and I will have learned a lot in the process :-)
+  * Do I have to make a ton of money? No!
+  * Cheap, fast, and easy to make populated PCBs. 3D print a case.
+    * Join a local robotics club, maker space, or even a library and you can borrow their equipment ;)
 
   * Helps you appreciate how much work it takes to make a product you use. As well as allows you to repair it potentially!
 ![](https://imgs.xkcd.com/comics/work.png)
