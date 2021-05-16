@@ -13,6 +13,7 @@ Note: Ranked by importance
 | **Power** (4V, 1A min) | Pass  | ?? | Exceeds 5V 2.1A | Exceeds 5V 2.1A |
 | **Looks** | Hard to get ribbon cable all black.<br /> Multi-color dupont apparently looks like a prototype and not scuff resistant (wires aren't double shrouded) | Great! | Great!  | Great!  |
 
+  * Micro USB dust plug: https://www.aliexpress.com/item/33019739380.html?spm=a2g0o.productlist.0.0.5f155881r1qkcg&algo_pvid=e39fff17-aa60-4c01-bfab-929a791dfe26&algo_expid=e39fff17-aa60-4c01-bfab-929a791dfe26-0&btsid=0b0a555316211435141991693eed72&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_
 
 
 ## Water resistant non-ugly connectors
