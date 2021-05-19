@@ -1,3 +1,9 @@
+## ESP32 Programming
+TODO: 
+  * Need to mirror the EN and IO0 pins from an ESP32 dev board. Pogo pins to pads on bottom? Would like to avoid them, but they are hard to beat. 
+  * How to disable the ESP32 of the non-programmed board? (the original board). Or we just use the external programmer thing so we don't have to cut a trace. 
+    * Ahhh! Use an ESP8266, which has a reset pin! Somehow I got it working before...but don't want to wear out the flash of the programmer ESP8266
+
 ### Pull Up Resistors
 Only needed for long lines. However, testing with 10m long coiled cable, even extended, on 3.3V driver there were no issues. Weird.
 
