@@ -2,7 +2,8 @@
   * Awaken the Inventor Within
 
 ## My Needs from the presentation
-  * Does this fulfill an **actual** need or want? Will people actually pay money for this? Or will it just get thrown away?
+  * Does this fulfill an **actual** need or want? Will it just get thrown away like many other fads?
+  * Will people actually pay money for this, or are they just wanting to encourage me without disappointing me?
   * I don't want the stress of (being late / disappointing) 10000 people asking for something
     * Simple, let someone else do the startup / kickstarter!
     * Release as open source
