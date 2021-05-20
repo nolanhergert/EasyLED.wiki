@@ -1,3 +1,6 @@
+## Electrostatic Discharge
+The ESP32 module ESP32WROOM32 or whatever, seems to have ESD protection already built in, at least for the 3.3V and GND rails. Awesome! Hopefully I can test it...
+
 ## Water Testing (No thermal cycling)
   * Bare 2-LED strip lasted several days, but curiously wore out on the 5V wire **and didn't break on the PCB anywhere** (despite wear). Maybe the solder joints last longer than bare copper?
   * With one q-tip of vinegar dipped into a small container of water (about .1% overall acetic acid concentration), the wire for the bare LED strip wore out within hours.
