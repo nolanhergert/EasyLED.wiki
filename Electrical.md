@@ -1,3 +1,6 @@
+## ESD?
+
+
 ## ESP32 Programming
 TODO: 
   * Need to mirror the EN and IO0 pins from an ESP32 dev board. Pogo pins to pads on bottom? Would like to avoid them, but they are hard to beat. 
