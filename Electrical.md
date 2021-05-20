@@ -4,6 +4,10 @@ TODO:
   * How to disable the ESP32 of the non-programmed board? (the original board). Or we just use the external programmer thing so we don't have to cut a trace. 
     * Ahhh! Use an ESP8266, which has a reset pin! Somehow I got it working before...but don't want to wear out the flash of the programmer ESP8266
 
+
+## USB 
+Just plug it in directly. Don't need to do resistors or anything on D+/D- lines, since ports are supposed to provide 500mA "dumb" current by default, and most provide more anyways. https://electronics.stackexchange.com/a/253011
+
 ### Pull Up Resistors
 Only needed for long lines. However, testing with 10m long coiled cable, even extended, on 3.3V driver there were no issues. Weird.
 
