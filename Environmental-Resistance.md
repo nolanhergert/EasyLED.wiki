@@ -1,5 +1,9 @@
 ## Electrostatic Discharge
-The ESP32 module ESP32WROOM32 or whatever, seems to have ESD protection already built in, at least for the 3.3V and GND rails. Awesome! Hopefully I can test it...
+The ESP32 module ESP32WROOM32 or whatever, seems to have ESD protection diode already built in, at least for the 3.3V and GND rails. Awesome! Hopefully I can test it...
+
+Article explaining TVS thing: https://blog.upverter.com/2019/11/29/adding-pcb-esd-protection-to-your-design/
+
+Part is $.05 on JLCPCB, but probably need one for each line?
 
 ## Water Testing (No thermal cycling)
   * Bare 2-LED strip lasted several days, but curiously wore out on the 5V wire **and didn't break on the PCB anywhere** (despite wear). Maybe the solder joints last longer than bare copper?
