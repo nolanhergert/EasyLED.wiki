@@ -2,6 +2,7 @@
 The ESP32 module ESP32WROOM32 or whatever, seems to test for ESD, and has a TVS already built in, at least for the 3.3V and GND rails. Awesome! Hopefully I can test it... https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
 
 Article explaining TVS thing: https://blog.upverter.com/2019/11/29/adding-pcb-esd-protection-to-your-design/
+  * Hackaday: https://hackaday.com/2016/10/25/what-does-esd-do-to-my-circuit-and-how-can-i-protect-against-it/
   * EEVBlog too: https://www.eevblog.com/forum/projects/esp32-suggestions/
 
 Part is $.05 on JLCPCB, but probably need one for each line?
