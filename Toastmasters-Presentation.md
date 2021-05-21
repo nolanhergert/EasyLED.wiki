@@ -24,6 +24,10 @@
 ![](https://imgs.xkcd.com/comics/work.png)
     * Invention and making big risky things is really a labor of love. I already have a helmet that suits me, but a number of people said they wanted one but weren't able to make one! It's a beautiful thing to be able to lay down your life for someone else's enjoyment <and yours too, in a circuitous way>
 
+  * Meeting people not like yourself is useful! I don't feel as much pressure to become someone that I'm not!
+    * Entrepreneurs wanting to make it big, living just on the edge. Thinking about ideas all day while being unemployed / "can't stand a 9 to 5". For some their sole joy is watching the ad dollars come in from whatever content people want to see.
+    * Learning another language well. "I couldn't get enough of Japanese culture / Korean dramas, I had to come here and learn their language and culture"
+
 > “The brick walls are there for a reason. The brick walls are not there to keep us out. The brick walls are there to give us a chance to show how badly we want something. Because the brick walls are there to stop the people who don’t want it badly enough. They’re there to stop the other people. --Randy Pausch”
 
 ### Who is the market?
