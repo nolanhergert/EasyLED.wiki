@@ -23,7 +23,8 @@
   * Helps you appreciate how much work it takes to make a product you use. As well as allows you to repair it potentially!
 ![](https://imgs.xkcd.com/comics/work.png)
     * Invention and making big risky things is really a labor of love. I already have a helmet that suits me, but a number of people said they wanted one but weren't able to make one! It's a beautiful thing to be able to lay down your life for someone else's enjoyment <and yours too, in a circuitous way>
-“The brick walls are there for a reason. The brick walls are not there to keep us out. The brick walls are there to give us a chance to show how badly we want something. Because the brick walls are there to stop the people who don’t want it badly enough. They’re there to stop the other people. --Randy Pausch”
+
+> “The brick walls are there for a reason. The brick walls are not there to keep us out. The brick walls are there to give us a chance to show how badly we want something. Because the brick walls are there to stop the people who don’t want it badly enough. They’re there to stop the other people. --Randy Pausch”
 
 ### Who is the market?
  * People who don't know how to solder / silicone / do wiring and don't want to screw it up. In fact, that's actually most people (including technical people!)
