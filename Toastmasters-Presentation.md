@@ -28,7 +28,6 @@
     * Entrepreneurs wanting to make it big, living just on the edge. Thinking about ideas all day while being unemployed / "can't stand a 9 to 5". For some their sole joy is watching the ad dollars come in from whatever content people want to see.
     * Learning another language well. "I couldn't get enough of Japanese culture / Korean dramas, I had to come here and learn their language and culture"
 
-> “The brick walls are there for a reason. The brick walls are not there to keep us out. The brick walls are there to give us a chance to show how badly we want something. Because the brick walls are there to stop the people who don’t want it badly enough. They’re there to stop the other people. --Randy Pausch”
 
 ### Who is the market?
  * People who don't know how to solder / silicone / do wiring and don't want to screw it up. In fact, that's actually most people (including technical people!)
@@ -38,7 +37,10 @@
      * 30,000 people :)  (out of 300 million)
      * Even an extreme niche is able to meet the wants/desires of thousands of people just in one country. More thoughts in "The Long Tail" by Chris Anderson. https://www.amazon.com/Long-Tail-Future-Business-Selling/dp/1401309666/
 
+### What is my competition?
+  * The harder it is to make the item, the harder others will have to work to replicate your work! 
 
+> “The brick walls are there for a reason. The brick walls are not there to keep us out. The brick walls are there to give us a chance to show how badly we want something. Because the brick walls are there to stop the people who don’t want it badly enough. They’re there to stop the other people. --Randy Pausch”
 
 
 
