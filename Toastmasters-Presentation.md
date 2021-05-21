@@ -16,6 +16,7 @@
   * I want to focus on lasting, useful products. Then again, are products really designed for planned obsolescence?
   * If someone else makes the product I'm looking for, great! I'll move onto something else and I will have learned a lot in the process :-)
   * Do I have to make a ton of money? No!
+    * Keeping it as a hobby early on is much less stress while you are working at your "day job" (which for me is even more fun, actually)
   * Cheap, fast, and easy to make populated PCBs. 3D print a case.
     * Join a local robotics club, maker space, or even a library and you can borrow their equipment ;)
 
