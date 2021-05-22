@@ -16,6 +16,7 @@ Making a snap fit is hard. I don't want it to be too tough to remove. But it nee
     * However, not sure why the snap is at the front instead of the back...
     * Also, impossible to injection mold.
   * Nice ideas on thingiverse though. "snap fit box"
+  * This one looks good! Vertical lid w/ snaps. https://www.thingiverse.com/thing:2866563. Would like a coin side opening though. Test 3D print at robotics?
 
 
 
