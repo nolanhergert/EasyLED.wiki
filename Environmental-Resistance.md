@@ -1,3 +1,20 @@
+## Case / Enclosure
+### Requirements
+  * Needs to be robust to dropping from 6 feet with the weight of a helmet. Ideally much heavier too, but that's a lot to ask.
+  * Ideally something that people can 3D print. But for max strength, I probably want to injection mold it, so I need to be able to create a "production" mold easily.
+  * Don't need to take it apart, generally. However, I don't necessarily want to make it difficult to modify or repair (clean up with flux), or replace. Gluing is out.
+  * Don't really care about no screw look at this point. Don't need side snaps.
+  * Needs to not vibrate (have play). Hard to get to this point with snap fits? Not sure.
+  * Easy to replace case if needed.
+
+### Notes
+https://www.reddit.com/r/product_design/comments/7tb9b0/screw_vs_snap_fit_vs_adhesives_vs_heat_staking/
+
+Making a snap fit is hard. I don't want it to be too tough to remove. But it needs to be strong and last. 
+  * https://www.youtube.com/watch?v=SvI8qrdAr1w
+
+I'm really feeling screws at this point.
+
 ## Electrostatic Discharge
 The ESP32 module ESP32WROOM32 or whatever, seems to test for ESD, and has a TVS already built in, at least for the 3.3V and GND rails. Awesome! Hopefully I can test it... https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
 
