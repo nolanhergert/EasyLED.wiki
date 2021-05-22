@@ -12,6 +12,10 @@ https://www.reddit.com/r/product_design/comments/7tb9b0/screw_vs_snap_fit_vs_adh
 
 Making a snap fit is hard. I don't want it to be too tough to remove. But it needs to be strong and last. 
   * https://www.youtube.com/watch?v=SvI8qrdAr1w
+  * An easier one? Sliding case (will work for the back side of PCB, where there are no parts). OpenSCAD. https://www.thingiverse.com/thing:201304
+    * However, not sure why the snap is at the front instead of the back...
+    * Also, impossible to injection mold.
+  * Nice ideas on thingiverse though. "snap fit box"
 
 
 
