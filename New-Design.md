@@ -3,7 +3,7 @@ Cables with less tension. More pliable wire.
 
 Not very bright in the daytime. Needs to be bright enough in the daytime to replace a red blinky, which *is* visible in the daytime from behind, at least.
 
-Changing each pin as a block felt clunky. He'd prefer it to be all open at once. But maybe some don't want everything at once. Accordion view!
+Changing each pin <on the UI> as a block felt clunky. He'd prefer it to be all open at once. But maybe some don't want everything at once. Accordion view!
 
 Weight wasn't an issue. 2X18650.
 
