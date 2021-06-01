@@ -1,3 +1,10 @@
+## Power
+1mm traces should carry ~2.5A. Good enough for now.
+
+### Via
+To carry the power, the drill size needs to be the same as the trace width. And the overall diameter needs to be 2X the drill size
+
+
 ## ESD?
 
 
