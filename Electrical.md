@@ -1,4 +1,5 @@
 ## Power
+Nice helpful PDF from TI: https://www.ti.com/lit/an/slva959a/slva959a.pdf
 1mm traces should carry ~2.5A. Good enough for now.
 
 ### Via
