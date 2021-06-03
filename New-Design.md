@@ -1,3 +1,6 @@
+### EEVBlog Feedback
+https://www.eevblog.com/forum/oshw/advice-on-a-portable-outdoor-led-strip-controller/
+
 ### Garrett
 Cables with less tension. More pliable wire.
 
