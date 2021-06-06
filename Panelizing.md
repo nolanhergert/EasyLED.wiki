@@ -5,6 +5,10 @@ Following Clough42's excellent instructions here. https://www.youtube.com/watch?
 
 Running into issues with James' BOM Panelizer...rewrite using Python?
 
+### Rewrite
+  * Dropdown for each board designer? Select proper columns and formatting without parsing or guessing.
+  * Offset for bottom and top rail?
+
 ## JLCPCB questions
   * Do I need side strips? Does it make your job easier?
   * Is there any way to easily increase the size of my board but avoid interfering overhanging components like micro usb?
