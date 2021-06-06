@@ -8,7 +8,7 @@ Running into issues with James' BOM Panelizer...rewrite using Python?
 ### Rewrite
   * Dropdown for each board designer? Select proper columns and formatting without parsing or guessing.
   * Ideally HTML + javascript so it's self hosted on Github and has no security issues.
-    * https://github.com/evanplaice/jquery-csv
+    * https://github.com/evanplaice/jquery-csv. Example using string? http://jsfiddle.net/koldev/QJu2Y/
 
 #### Optional
   * Offset for bottom and top rail?
