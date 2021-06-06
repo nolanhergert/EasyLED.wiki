@@ -7,6 +7,9 @@ Running into issues with James' BOM Panelizer...rewrite using Python?
 
 ### Rewrite
   * Dropdown for each board designer? Select proper columns and formatting without parsing or guessing.
+  * Ideally HTML + javascript so it's self hosted on Github and has no security issues.
+
+#### Optional
   * Offset for bottom and top rail?
 
 ## JLCPCB questions
