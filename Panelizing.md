@@ -2,6 +2,7 @@ Following Clough42's excellent instructions here. https://www.youtube.com/watch?
 
   * Set Canvas Origin so everything is positive
   * ~~Board outline on keepout layer?~~ Don't need it
+  * Existing code: https://github.com/clough42/pcb-tools/blob/master/bom-panelizer/src/main/java/com/clough42/bom/panelizer/panelizer/Panelizer.java
 
 Running into issues with James' BOM Panelizer...rewrite using Python?
 
