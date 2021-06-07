@@ -15,6 +15,7 @@ Note: Ranked by importance
 
   * Micro USB dust plug: https://www.aliexpress.com/item/33019739380.html?spm=a2g0o.productlist.0.0.5f155881r1qkcg&algo_pvid=e39fff17-aa60-4c01-bfab-929a791dfe26&algo_expid=e39fff17-aa60-4c01-bfab-929a791dfe26-0&btsid=0b0a555316211435141991693eed72&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_
 
+  * Micro USB connector. Deciding between MICRO 4P DIP (1A max per pin, $.044 each), and MICRO XNJ NB ($.055 each, but 1.8A per pin). Easy decision I think...
 
 ## Water resistant non-ugly connectors
   * I personally don't mind using .1" header connectors (dupont wire) and marine (hot glue lined) heat shrink, but they apparently don't look that professional.
