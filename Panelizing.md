@@ -1,3 +1,7 @@
+Am ok with default panelizer in EasyEDA if I use a micro usb connector that doesn't have downturned edges! Saves a lot of work, although I might come back to it someday...
+
+
+
 Following Clough42's excellent instructions here. https://www.youtube.com/watch?v=UNSda6lv4cM
 
   * Set Canvas Origin so everything is positive
