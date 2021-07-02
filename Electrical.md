@@ -13,8 +13,10 @@ To carry the power, the drill size needs to be the same as the trace width. And 
 Use external USB serial programmer (installing drivers is annoying but works, can't do multiple on Windows) or Wemos D1 mini board for now (can do multiple I think)
   * Tried using other ESP32 board's serial, but it refused to connect even though I was in bootloader mode and could read the serial just fine.
 
-For whatever reason the Arduino GUI is flashing ESP32 binaries at 0x0, 0x1000, and another at a later spot. Probably need to do that too? Not sure yet.
-> esptool.py -b 921600 write_flash 0x10000 .\blink.ino.esp32.bin
+Need to flash arduino bootloader at 0x0 and then full wled binary at 0x10000. Get both from https://github.com/Aircoookie/WLED/releases
+
+> esptool.py -b 921600 write_flash 0x0 esp_bootloader_v2.bin
+> esptool.py -b 921600 write_flash 0x10000 WLED_0.13.0-b0_ESP32.bin
 
 ### Bootloader mode
   * Just do switches on breadboard for now? Simple and done. Volume up and do automatically later?
