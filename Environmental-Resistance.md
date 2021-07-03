@@ -18,9 +18,10 @@ Making a snap fit is hard. I don't want it to be too tough to remove. But it nee
   * Nice ideas on thingiverse though. "snap fit box"
   * This one looks good! Vertical lid w/ snaps. https://www.thingiverse.com/thing:2866563. Would like a coin side opening though. Test 3D print at robotics?
 
-
-
 I'm really feeling screws at this point.
+
+## USB Micro dimensions
+Page 20 of this USB spec doc: https://raw.githubusercontent.com/hellamps/Kindle3uart/master/non-free/docs/Micro-USB_1_01.pdf
 
 ## Electrostatic Discharge
 The ESP32 module ESP32WROOM32 or whatever, seems to test for ESD, and has a TVS already built in, at least for the 3.3V and GND rails. Awesome! Hopefully I can test it... https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
