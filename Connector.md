@@ -13,6 +13,7 @@ Note: Ranked by importance
 | **Power** (4V, 1A min) |  >5V >2.1A  | Some connectors are 1A rated, not sure about cables | 5V 1.8A | 5V 2.1A? |
 | **Looks** | Hard to get ribbon cable all black.<br /> Multi-color dupont apparently looks like a prototype and not scuff resistant (wires aren't double shrouded)<br />Can't find waterproof plugs<br/>Not keyed | Great! | Great!  | Great!  |
 
+  * Micro USB cable, tending away from the non-injection-molded cheap design since the connector can come apart fairly easily apparently. https://www.amazon.com/dp/B06X9X428M/ref=sspa_dk_detail_2?pd_rd_i=B06X9X428M, https://www.amazon.com/dp/B0784FGRXV/ref=sspa_dk_detail_4?pd_rd_i=B0784FGRXVp13NParams&. Need consistent quality!
   * Micro USB dust plug: https://www.aliexpress.com/item/33019739380.html?spm=a2g0o.productlist.0.0.5f155881r1qkcg&algo_pvid=e39fff17-aa60-4c01-bfab-929a791dfe26&algo_expid=e39fff17-aa60-4c01-bfab-929a791dfe26-0&btsid=0b0a555316211435141991693eed72&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_
 
   * Micro USB connector. Deciding between MICRO 4P DIP (1A max per pin, $.044 each), and MICRO XNJ NB ($.055 each, but 1.8A per pin). Easy decision I think...
