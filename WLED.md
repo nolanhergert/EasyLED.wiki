@@ -4,7 +4,8 @@ mode_noise16_2, mode_noise16_3, https://github.com/Aircoookie/WLED/blob/e04b9656
 
 Pride 2015: https://github.com/Aircoookie/WLED/blob/e04b9656593818694ec498e710d07660656bcc32/wled00/FX.cpp#L1658
   * SEGMENT.speed: Animation speed
-  * SEGENV.step: Environment step (ticks since start)
+  * SEGENV.step: ?? Environment step (ticks since start) (why does it increment it inside the effect?)
+  * Where does fire/intensity go?
 
 ## Quirks
   * TXD0 is pin 1, and RXD0 is pin 3. Awesome!
