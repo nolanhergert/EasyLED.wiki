@@ -1,4 +1,6 @@
 ## Chunky shifting
+Some chunkiness is from truncation, but some other is from ColorFromPalette only accepting 8 bits. :/ Here's an attempt to extend it: https://wokwi.com/arduino/projects/285170662915441160
+
 
   * -O2 optimization doesn't change the chunkiness! Even for code right next to each other!
 ```
