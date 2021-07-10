@@ -1,12 +1,18 @@
-## Chunky shifting
-Some chunkiness is from truncation, but some other is from ColorFromPalette only accepting 8 bits. :/ Here's an attempt to extend it: https://wokwi.com/arduino/projects/285170662915441160
-
-
-  * -O2 optimization doesn't change the chunkiness! Even for code right next to each other!
+## Chunky shifting at slow speeds
+  * Truncation
+    * -O2 optimization doesn't change the chunkiness! Even for code right next to each other!
 ```
 uint8_t noise = inoise16(real_x, real_y, real_z) >> 8;   // get the noise data and scale it down
 uint8_t index = sin8(noise * 3);                         // map LED color based on noise data
 ```
+  * ColorFromPalette only accepting 8 bits. :/ Here's an attempt to extend it: https://wokwi.com/arduino/projects/285170662915441160
+  * Doesn't cause chunkiness, but the 2nd i+SEGLEN (should be j+SEGLEN for 2D arrays) is useless and confusing for 1D strips! Instead of a flat line (slope = 0) advancing by step each time, it's now a diagonal (slope = 1) that also advances only by step each time...
+```
+uint8_t index = inoise8(i * SEGLEN, SEGENV.step + i * SEGLEN);
+```
+
+
+
 
 Want the shift for noise 2 and 3 to match what is done for Pride 2015. Super slick slow mo instead of just chunky.
 
