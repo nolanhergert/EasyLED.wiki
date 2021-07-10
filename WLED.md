@@ -1,4 +1,6 @@
-## Chunky shifting at slow speeds
+## Understanding noise1
+Original (from FastLED): 
+### Chunky shifting at slow speeds
   * Truncation
     * -O2 optimization doesn't change the chunkiness! Even for code right next to each other!
 ```
@@ -6,7 +8,13 @@ uint8_t noise = inoise16(real_x, real_y, real_z) >> 8;   // get the noise data a
 uint8_t index = sin8(noise * 3);                         // map LED color based on noise data
 ```
   * ColorFromPalette only accepting 8 bits. :/ Here's an attempt to extend it: https://wokwi.com/arduino/projects/285170662915441160
-  * Doesn't cause chunkiness, but the 2nd i+SEGLEN (should be j+SEGLEN for 2D arrays) is useless and confusing for 1D strips! Instead of a flat line (slope = 0) advancing by step each time, it's now a diagonal (slope = 1) that also advances only by step each time...
+  * Why the sin8? This makes it even more non-linear and doubly-mapped to boot! (as opposed to just a line)
+```
+uint8_t index = sin8(noise * 3);
+```
+### Other stuff
+  * Don't understand why inoise16 is used if it's just going to be right shifted 8 at the end (the precision going in isn't needed!).
+  * Doesn't cause chunkiness, but the 2nd i+SEGLEN (should be j+SEGLEN for 2D arrays) is useless and confusing for 1D strips! Instead of a flat line (slope = 0) advancing by step each time, it's now a diagonal (slope = 1) that also advances only by step each time. It happens in other ways inoise(const, const, i*scale + step) ?!?!
 ```
 uint8_t index = inoise8(i * SEGLEN, SEGENV.step + i * SEGLEN);
 ```
