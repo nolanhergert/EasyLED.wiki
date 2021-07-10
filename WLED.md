@@ -1,3 +1,11 @@
+## Chunky shifting
+
+  * -O2 optimization doesn't change the chunkiness! Even for code right next to each other!
+```
+uint8_t noise = inoise16(real_x, real_y, real_z) >> 8;   // get the noise data and scale it down
+uint8_t index = sin8(noise * 3);                         // map LED color based on noise data
+```
+
 Want the shift for noise 2 and 3 to match what is done for Pride 2015. Super slick slow mo instead of just chunky.
 
 mode_noise16_2, mode_noise16_3, https://github.com/Aircoookie/WLED/blob/e04b9656593818694ec498e710d07660656bcc32/wled00/FX.cpp#L1915
