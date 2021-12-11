@@ -7,7 +7,15 @@
   * Needs to not vibrate (have play). Hard to get to this point with snap fits? Not sure.
   * Easy to replace case if needed.
 
-### Notes
+### Notes v2
+  * What about sealing around the USB cables? 
+    * Can't use typical cable glands, as the USB micro connector is wider than the cable
+    * Can use injection molding to overmold a gasket directly on the cable, but is not as flexible to moving around.
+  * What durometer do I need to make a good seal on 3d printed parts? 
+    * Need enough tension to make a squish. Can use bolts and nuts as side "tension holders" that require the user to press down first and then insert the bolts as holding the tension. Or try for snap fit or a project box snap, they seem really bulky though and still require bolts.
+      * https://www.thingiverse.com/thing:4555276 is an example waterproof case with snap fit-ish clips that I don't really like. Easy to open though.
+    * Can test hot glue, acetic acid cure silicone, and non acetic acid cure silicone. Need to make gasket flat using a dragger ala https://youtu.be/76KV98fSzF8?t=110
+### Notes v1
 https://www.reddit.com/r/product_design/comments/7tb9b0/screw_vs_snap_fit_vs_adhesives_vs_heat_staking/
 
 Making a snap fit is hard. I don't want it to be too tough to remove. But it needs to be strong and last. 
