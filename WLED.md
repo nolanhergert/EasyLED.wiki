@@ -1,5 +1,11 @@
 ## Understanding noise1
 Original (from FastLED): 
+
+Discourse discussion to update:
+https://wled.discourse.group/t/improving-noise-effects-at-slow-speeds/3180
+  * Would like to create a unit test
+
+
 ### Chunky shifting at slow speeds
   * Truncation
     * -O2 optimization doesn't change the chunkiness! Even for code right next to each other!
