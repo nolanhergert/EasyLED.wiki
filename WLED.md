@@ -6,6 +6,7 @@ https://wled.discourse.group/t/improving-noise-effects-at-slow-speeds/3180
   * Would like to create a unit test.
   * Need to mock the library calls, or just include them directly! Make a WLED fork with unit test runner. Maybe there's a way to simplify the colormap and inoise16 so you can test and debug with easy graphs visually. Mock inoise16 and sin8 as simple passthroughs of f(x) = x?
     * Where is existing changes? I think on your fork of WLED...
+  * Even with the simplest change, I couldn't figure out why it was turning black. At this point, I don't care, as Noise 3 / Noise Pal fit the bill. It's weird. Maybe post to WLED forum?
 
 
 ### Chunky shifting at slow speeds
